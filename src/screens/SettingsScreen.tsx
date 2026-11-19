@@ -210,6 +210,15 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
                     Worker checked
                   </span>
                 )}
+                <a
+                  href="/local-connect.apk"
+                  download="LocalConnect.apk"
+                  data-testid="download_apk_button"
+                  className="flex h-10 items-center gap-1.5 rounded-xl bg-[var(--lc-primary-container)] px-3.5 text-xs font-semibold text-[var(--lc-on-primary-container)] hover:opacity-90 whitespace-nowrap"
+                >
+                  <Smartphone size={14} />
+                  <span>Download APK</span>
+                </a>
                 <button
                   type="button"
                   onClick={handleCheckUpdates}

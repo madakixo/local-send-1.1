@@ -1,0 +1,6 @@
+{
+  "name": "Local Connect",
+  "description": "Peer-to-peer Wi-Fi network and Bluetooth communication app for instant messaging, file sharing, and device discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

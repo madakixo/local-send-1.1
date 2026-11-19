@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --lc-primary: #006689;
+  --lc-on-primary: #ffffff;
+  --lc-primary-container: #c3e8ff;
+  --lc-on-primary-container: #001e2c;
+
+  --lc-secondary: #006a6a;
+  --lc-on-secondary: #ffffff;
+  --lc-secondary-container: #9cf1f0;
+  --lc-on-secondary-container: #002020;
+
+  --lc-tertiary: #5b5b80;
+  --lc-on-tertiary: #ffffff;
+  --lc-tertiary-container: #e1e0ff;
+  --lc-on-tertiary-container: #181839;
+
+  --lc-background: #f8fdff;
+  --lc-on-background: #001f2a;
+  --lc-surface: #ffffff;
+  --lc-on-surface: #001f2a;
+  --lc-surface-variant: #dce3e9;
+  --lc-on-surface-variant: #40484d;
+  --lc-border: #cfd8df;
+
+  --lc-wifi-blue: #0288d1;
+  --lc-bt-purple: #7c4dff;
+  --lc-connected-green: #00c853;
+  --lc-disconnected-red: #d32f2f;
+  --lc-warning-amber: #ffab00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --lc-primary: #78dcff;
+    --lc-on-primary: #003549;
+    --lc-primary-container: #004c68;
+    --lc-on-primary-container: #c3e8ff;
+
+    --lc-secondary: #80d5d4;
+    --lc-on-secondary: #003737;
+    --lc-secondary-container: #005050;
+    --lc-on-secondary-container: #9cf1f0;
+
+    --lc-tertiary: #c4c3ea;
+    --lc-on-tertiary: #2d2d4f;
+    --lc-tertiary-container: #434367;
+    --lc-on-tertiary-container: #e1e0ff;
+
+    --lc-background: #0d1b2a;
+    --lc-on-background: #e1f5fe;
+    --lc-surface: #112233;
+    --lc-on-surface: #e1f5fe;
+    --lc-surface-variant: #1e3245;
+    --lc-on-surface-variant: #c0c7cd;
+    --lc-border: #243b53;
+
+    --lc-wifi-blue: #38bdf8;
+    --lc-bt-purple: #a78bfa;
+    --lc-connected-green: #00e676;
+    --lc-disconnected-red: #ff5252;
+    --lc-warning-amber: #ffab00;
+  }
+}
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background-color: var(--lc-background);
+  color: var(--lc-on-background);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
